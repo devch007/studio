@@ -19,4 +19,4 @@ class8/science/science-activities.html
 ```
 Add a new simulation by dropping its HTML into `class<N>/<subject>/` and adding one entry to the `GAMES` array near the top of the script in `index.html`.
 
-Human Body Explorer 360 is fully standalone: Three.js and the seven realistic organ models (from devch007/anatomy, simplified and meshopt-compressed) are embedded in the HTML, so it also works offline and from `file://`.
+Human Body Explorer 360 is fully standalone (about 7 MB): Three.js and a full anatomical body are embedded in the HTML, so it works offline and from `file://`. The anatomy is BodyParts3D, © The Database Center for Life Science, licensed CC BY-SA 2.1 Japan; it was simplified, recoloured and grouped into eight body systems, with reproductive organs left out. Limb vessels, peripheral nerves, the spinal cord and the thyroid are generated in the browser from the real bone positions.
