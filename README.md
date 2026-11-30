@@ -12,6 +12,7 @@ class6/science/holo-solar-system.html
 class6/science/science-activities.html
 class7/science/acid-base-solutions.html
 class7/science/electric-circuit-lab.html
+class7/science/human-body-explorer-360.html
 class7/science/science-activities.html
 class8/science/cell-explorer-360.html
 class8/science/science-activities.html
